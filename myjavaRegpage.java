@@ -2,9 +2,6 @@
 2nd line of java code by dev B
 3rd line of java code by dev A
 4th line of java code by dev B
-
-
-complete urgent task by EOD
 =======
 2ns day lines completed
 3rd day lines completed
@@ -17,3 +14,4 @@ by main branch
 by new branch
 
 by dev A
+by dev bB
